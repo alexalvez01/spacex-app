@@ -5,8 +5,8 @@ const Header = () => {
        <div class="Header-main">
            <div class="Header-logo">
                <h1>
-                    <a href="/">
-                        <span>100tifico.co</span>
+                    <a href="#/">
+                        <span>SpaceX.co</span>
                     </a>
                </h1>
            </div>
